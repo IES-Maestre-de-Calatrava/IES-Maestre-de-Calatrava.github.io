@@ -1,103 +1,186 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>IES Maestre de Calatrava - Proyectos y Documentación</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+    <meta name="description"
+        content="Portal de proyectos, documentación y recursos tecnológicos desarrollados por el alumnado y profesorado del IES Maestre de Calatrava.">
 
-        body {
-            font-family: Segoe UI, Arial, sans-serif;
-            background: linear-gradient(135deg, #1e3c72, #2a5298);
-            color: white;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
+    <link rel="stylesheet" href="style.css">
 
-        .container {
-            max-width: 900px;
-            text-align: center;
-            padding: 40px;
-        }
-
-        h1 {
-            font-size: 3rem;
-            margin-bottom: 20px;
-        }
-
-        p {
-            font-size: 1.2rem;
-            line-height: 1.6;
-            margin-bottom: 30px;
-        }
-
-        .cards {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 20px;
-            justify-content: center;
-            margin-top: 30px;
-        }
-
-        .card {
-            background: rgba(255,255,255,0.12);
-            backdrop-filter: blur(10px);
-            border-radius: 12px;
-            padding: 25px;
-            width: 250px;
-            transition: 0.3s;
-        }
-
-        .card:hover {
-            transform: translateY(-5px);
-            background: rgba(255,255,255,0.20);
-        }
-
-        .card a {
-            color: white;
-            text-decoration: none;
-            font-weight: bold;
-            display: block;
-            margin-top: 10px;
-        }
-
-        footer {
-            margin-top: 40px;
-            opacity: 0.8;
-            font-size: 0.9rem;
-        }
-    </style>
 </head>
+
 <body>
 
-<div class="container">
+    <!-- CABECERA -->
 
-    <h1>IES Maestre de Calatrava</h1>
+    <header>
 
-    <p>
-        Bienvenido al portal de proyectos, documentación y recursos
-        desarrollados por el alumnado y profesorado del centro.
-    </p>
+        <div class="header-content">
 
-    <div class="cards">
+            <div class="header-title">
+                <h1>IES Maestre de Calatrava</h1>
+                <p>Portal de Proyectos y Documentación</p>
+            </div>
 
-        <div class="card">
-            <h2>📚 Documentación</h2>
-            <p>Guías, manuales y recursos técnicos.</p>
-            <a href="./incubadora_software_documentacion/">Acceder</a>
         </div>
 
-        <div class="card">
-            <h2>💻 Proyectos</h2>
-            <p>Aplicaciones y desarrollos realizados por el alumnado.</p>
-            <a href="#">Próximamente</a>
+    </header>
+
+    <!-- MENÚ -->
+
+    <nav class="menu">
+
+        <a href="https://iesmaestredecalatrava.es/" target="_blank">
+            Web del Centro
+        </a>
+
+        <a href="./incubadora_software_documentacion/">
+            Documentación
+        </a>
+
+        <a href="#">
+            Proyectos
+        </a>
+
+        <a href="#">
+            Innovación
+        </a>
+
+        <a href="#">
+            Recursos
+        </a>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-left">
+
+            <img
+                src="img/logotipo-ies-maestredecalatrava-1.png"
+                alt="IES Maestre de Calatrava"
+                class="logo-principal">
+
+            <h2>
+                Desarrollo de Software e Innovación Educativa
+            </h2>
+
+            <p>
+                Bienvenido al espacio donde se recopilan los proyectos,
+                aplicaciones, documentación técnica y recursos desarrollados
+                por el alumnado y profesorado del IES Maestre de Calatrava.
+            </p>
+
+            <p>
+                Este portal reúne materiales relacionados con Desarrollo de
+                Aplicaciones Multiplataforma (DAM), Desarrollo de Aplicaciones
+                Web (DAW), Administración de Sistemas Informáticos en Red (ASIR)
+                y otras iniciativas tecnológicas del centro.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="./incubadora_software_documentacion/"
+                    class="btn">
+                    Acceder a la documentación
+                </a>
+
+                <a href="https://iesmaestredecalatrava.es/"
+                    target="_blank"
+                    class="btn-secondary">
+                    Visitar la web oficial
+                </a>
+
+            </div>
+
         </div>
 
+        <div class="hero-right">
+
+            <img
+                src="img/ies-maestre-desarrollo-software.webp"
+                alt="IES Maestre de Calatrava y proyectos de desarrollo software">
+
+        </div>
+
+    </section>
+
+    <!-- TARJETAS -->
+
+    <section class="cards">
+
+        <article class="card">
+
+            <h3>📚 Documentación</h3>
+
+            <p>
+                Manuales, procedimientos, guías técnicas,
+                documentación de proyectos y recursos formativos.
+            </p>
+
+            <a href="./incubadora_software_documentacion/"
+                class="btn">
+                Acceder
+            </a>
+
+        </article>
+
+        <article class="card">
+
+            <h3>💻 Proyectos</h3>
+
+            <p>
+                Aplicaciones y soluciones desarrolladas
+                por el alumnado de los ciclos formativos.
+            </p>
+
+            <a href="#"
+                class="btn-secondary">
+                Próximamente
+            </a>
+
+        </article>
+
+        <article class="card">
+
+            <h3>🚀 Innovación</h3>
+
+            <p>
+                Iniciativas de transformación digital,
+                emprendimiento y proyectos colaborativos.
+            </p>
+
+            <a href="#"
+                class="btn-secondary">
+                Próximamente
+            </a>
+
+        </article>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 IES Maestre de Calatrava · Ciudad Real
+        </p>
+
+        <p>
+            Portal de proyectos y documentación tecnológica
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
